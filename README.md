@@ -1,6 +1,6 @@
 # Colab AI Video — Render GPU T4 Gratis
 
-## video-gpu-t4-ananimatediff.ipynb
+## video-gpu-t4-animatediff.ipynb
 Render video AI pendek (2–4 detik) pakai **AnimateDiff-Lightning** + **epiCRealism** di Google Colab free (GPU T4).
 
 ### Cara Pakai
